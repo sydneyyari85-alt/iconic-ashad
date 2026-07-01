@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iconic Ashad — Deviens la version disciplinée de toi-même</title>
+<meta name="description" content="Iconic Ashad est une plateforme de développement personnel gamifiée : défis quotidiens, objectifs, récompenses, XP, niveaux et statistiques pour construire ta discipline jour après jour.">
+<meta name="keywords" content="discipline, développement personnel, habitudes, productivité, gamification, motivation">
+<meta name="author" content="Ashad">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Iconic Ashad — Deviens la version disciplinée de toi-même">
+<meta property="og:description" content="Plateforme gamifiée de discipline : défis, objectifs, XP, niveaux, badges et statistiques.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/og-cover.png">
+
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+<!-- Polices (Google Fonts - pas de framework, uniquement des polices) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===================== SKIP LINK (accessibilité) ===================== -->
+<a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+<!-- ===================== HEADER / NAVIGATION ===================== -->
+<header class="site-header" id="site-header">
+  <nav class="nav-bar" aria-label="Navigation principale">
+    <a href="#hero" class="nav-logo">ICONIC <span>ASHAD</span></a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#pillars">Piliers</a></li>
+      <li><a href="#challenges">Défis</a></li>
+      <li><a href="#goals">Objectifs</a></li>
+      <li><a href="#rewards">Récompenses</a></li>
+      <li><a href="#calendar">Calendrier</a></li>
+      <li><a href="#journal">Journal</a></li>
+      <li><a href="#stats">Statistiques</a></li>
+      <li><a href="#badges">Badges</a></li>
+      <li><a href="#settings">Paramètres</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-status">
+      <span class="nav-level" id="nav-level">Nv. 1</span>
+      <span class="nav-xp" id="nav-xp">0 XP</span>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-text reveal">
+      <p class="hero-eyebrow">Discipline. Mental. Ascension.</p>
+      <h1 class="hero-title">Deviens <span class="gold-text">Iconic</span>.<br>Un jour à la fois.</h1>
+      <p class="hero-subtitle">
+        Iconic Ashad transforme ta discipline en jeu : défis quotidiens, objectifs suivis,
+        récompenses méritées et progression mesurée. Ce n'est pas de la motivation passagère —
+        c'est un système.
+      </p>
+      <div class="hero-actions">
+        <a href="#challenges" class="btn btn-gold">Commencer un défi</a>
+        <a href="#about" class="btn btn-outline">Découvrir le concept</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" aria-hidden="true">
+      <!-- Élément signature : anneau XP circulaire -->
+      <svg class="xp-ring xp-ring--hero" viewBox="0 0 220 220" id="hero-xp-ring">
+        <circle class="xp-ring-track" cx="110" cy="110" r="96"></circle>
+        <circle class="xp-ring-progress" cx="110" cy="110" r="96" id="hero-xp-progress"></circle>
+      </svg>
+      <div class="xp-ring-center">
+        <span class="xp-ring-level" id="hero-ring-level">1</span>
+        <span class="xp-ring-label">Niveau</span>
+      </div>
+      <div class="hero-badge-float">Débutant</div>
+    </div>
+  </div>
+  <div class="hero-scroll-cue" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ===================== SECTION À PROPOS ===================== -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">La mission</p>
+    <h2 class="section-title reveal">La discipline bat la motivation, chaque fois.</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          La motivation va et vient. Elle dépend de ton humeur, de ta nuit de sommeil, de ta météo intérieure.
+          La discipline, elle, ne demande pas la permission — elle se construit par répétition, un choix simple
+          à la fois, jusqu'à devenir une identité.
+        </p>
+        <p>
+          Iconic Ashad existe pour rendre cette répétition visible et gratifiante. Chaque défi accompli, chaque
+          objectif tenu, chaque jour tracé sur le calendrier est une preuve concrète que tu deviens quelqu'un
+          de plus solide.
+        </p>
+      </div>
+      <div class="about-benefits reveal">
+        <div class="benefit-row">
+          <span class="benefit-num">01</span>
+          <div>
+            <h3>Clarté</h3>
+            <p>Tu sais exactement ce que tu dois faire aujourd'hui, sans te noyer dans les intentions vagues.</p>
+          </div>
+        </div>
+        <div class="benefit-row">
+          <span class="benefit-num">02</span>
+          <div>
+            <h3>Preuve</h3>
+            <p>Chaque action est enregistrée. Ta progression devient un fait, pas un sentiment.</p>
+          </div>
+        </div>
+        <div class="benefit-row">
+          <span class="benefit-num">03</span>
+          <div>
+            <h3>Constance</h3>
+            <p>Le système de streaks et de niveaux te récompense pour revenir, encore et encore.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION LES PILIERS ===================== -->
+<section class="pillars" id="pillars">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Les fondations</p>
+    <h2 class="section-title reveal">Six piliers. Une seule direction : toi, en mieux.</h2>
+
+    <div class="pillars-grid">
+      <div class="pillar-card reveal">
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2L4 6v6c0 5.5 3.4 9.7 8 11 4.6-1.3 8-5.5 8-11V6l-8-4z"/></svg>
+        </div>
+        <h3>Discipline</h3>
+        <p>Fais ce qui doit être fait, surtout quand l'envie n'est pas là.</p>
+      </div>
+      <div class="pillar-card reveal">
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 00-5 5c0 2 1 3 1 5v2a2 2 0 002 2h4a2 2 0 002-2v-2c0-2 1-3 1-5a5 5 0 00-5-5z"/><path d="M9 21h6"/></svg>
+        </div>
+        <h3>Mental</h3>
+        <p>Renforce ta capacité à tenir bon quand le chemin devient inconfortable.</p>
+      </div>
+      <div class="pillar-card reveal">
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 12l4-4 4 4 6-6 4 4"/></svg>
+        </div>
+        <h3>Habitudes</h3>
+        <p>Automatise les bons comportements pour qu'ils ne dépendent plus de ta volonté.</p>
+      </div>
+      <div class="pillar-card reveal">
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg>
+        </div>
+        <h3>Productivité</h3>
+        <p>Concentre ton énergie sur ce qui compte réellement, pas sur ce qui occupe.</p>
+      </div>
+      <div class="pillar-card reveal">
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.5"/></svg>
+        </div>
+        <h3>Objectifs</h3>
+        <p>Transforme les ambitions floues en cibles claires et mesurables.</p>
+      </div>
+      <div class="pillar-card reveal">
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg>
+        </div>
+        <h3>Santé</h3>
+        <p>Un corps entretenu soutient un esprit discipliné. Les deux avancent ensemble.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION DÉFIS QUOTIDIENS ===================== -->
+<section class="challenges" id="challenges">
+  <div class="section-inner">
+    <div class="section-header-row reveal">
+      <div>
+        <p class="section-eyebrow">Aujourd'hui</p>
+        <h2 class="section-title">Défis quotidiens</h2>
+      </div>
+      <button class="btn btn-gold" id="add-challenge-btn">+ Ajouter un défi</button>
+    </div>
+
+    <div class="filter-row reveal">
+      <button class="filter-chip active" data-filter="all">Tous</button>
+      <button class="filter-chip" data-filter="pending">En cours</button>
+      <button class="filter-chip" data-filter="done">Terminés</button>
+    </div>
+
+    <div class="challenges-grid" id="challenges-list">
+      <!-- Injecté en JavaScript -->
+    </div>
+    <p class="empty-state" id="challenges-empty" hidden>Aucun défi pour l'instant. Ajoute ton premier défi pour commencer à gagner de l'XP.</p>
+  </div>
+</section>
+
+<!-- ===================== SECTION MES OBJECTIFS ===================== -->
+<section class="goals" id="goals">
+  <div class="section-inner">
+    <div class="section-header-row reveal">
+      <div>
+        <p class="section-eyebrow">Vision long terme</p>
+        <h2 class="section-title">Mes objectifs</h2>
+      </div>
+      <button class="btn btn-gold" id="add-goal-btn">+ Ajouter un objectif</button>
+    </div>
+
+    <div class="goals-list" id="goals-list">
+      <!-- Injecté en JavaScript -->
+    </div>
+    <p class="empty-state" id="goals-empty" hidden>Aucun objectif défini. Fixe ta première cible.</p>
+  </div>
+</section>
+
+<!-- ===================== SECTION RÉCOMPENSES ===================== -->
+<section class="rewards" id="rewards">
+  <div class="section-inner">
+    <div class="section-header-row reveal">
+      <div>
+        <p class="section-eyebrow">Mérité, pas donné</p>
+        <h2 class="section-title">Récompenses</h2>
+      </div>
+      <button class="btn btn-gold" id="add-reward-btn">+ Créer une récompense</button>
+    </div>
+
+    <div class="rewards-grid" id="rewards-list">
+      <!-- Injecté en JavaScript -->
+    </div>
+    <p class="empty-state" id="rewards-empty" hidden>Aucune récompense créée. Ajoute quelque chose qui te fait envie.</p>
+  </div>
+</section>
+
+<!-- ===================== SECTION XP / NIVEAUX ===================== -->
+<section class="xp-section" id="xp">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Ta progression</p>
+    <h2 class="section-title reveal">Expérience &amp; niveaux</h2>
+
+    <div class="xp-dashboard reveal">
+      <div class="xp-dashboard-ring">
+        <svg class="xp-ring xp-ring--dash" viewBox="0 0 220 220">
+          <circle class="xp-ring-track" cx="110" cy="110" r="96"></circle>
+          <circle class="xp-ring-progress" cx="110" cy="110" r="96" id="dash-xp-progress"></circle>
+        </svg>
+        <div class="xp-ring-center">
+          <span class="xp-ring-level" id="dash-ring-level">1</span>
+          <span class="xp-ring-label" id="dash-ring-title">Débutant</span>
+        </div>
+      </div>
+
+      <div class="xp-dashboard-info">
+        <div class="xp-stat">
+          <span class="xp-stat-num" id="total-xp-display" data-count="0">0</span>
+          <span class="xp-stat-label">XP total</span>
+        </div>
+        <div class="xp-progress-bar-wrap">
+          <div class="xp-progress-bar"><div class="xp-progress-fill" id="xp-progress-fill"></div></div>
+          <p class="xp-progress-caption" id="xp-progress-caption">0 / 100 XP jusqu'au niveau 2</p>
+        </div>
+
+        <h3 class="xp-history-title">Historique récent</h3>
+        <ul class="xp-history-list" id="xp-history-list">
+          <!-- Injecté en JavaScript -->
+        </ul>
+      </div>
+    </div>
+
+    <div class="levels-track reveal" id="levels-track">
+      <!-- Injecté en JavaScript -->
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION CALENDRIER ===================== -->
+<section class="calendar-section" id="calendar">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Vue d'ensemble</p>
+    <h2 class="section-title reveal">Calendrier de discipline</h2>
+
+    <div class="calendar-card reveal">
+      <div class="calendar-header">
+        <button id="cal-prev" aria-label="Mois précédent">‹</button>
+        <h3 id="cal-month-label">—</h3>
+        <button id="cal-next" aria-label="Mois suivant">›</button>
+      </div>
+      <div class="calendar-weekdays">
+        <span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span>
+      </div>
+      <div class="calendar-grid" id="calendar-grid">
+        <!-- Injecté en JavaScript -->
+      </div>
+      <div class="calendar-legend">
+        <span><i class="dot dot-green"></i> Réussi</span>
+        <span><i class="dot dot-yellow"></i> Partiel</span>
+        <span><i class="dot dot-red"></i> Échoué</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION JOURNAL PERSONNEL ===================== -->
+<section class="journal" id="journal">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Introspection</p>
+    <h2 class="section-title reveal">Journal personnel</h2>
+
+    <div class="journal-layout">
+      <form class="journal-form reveal" id="journal-form">
+        <label for="journal-mood">Humeur du jour</label>
+        <div class="mood-picker" id="mood-picker">
+          <button type="button" class="mood-btn" data-mood="😄" aria-label="Très bien">😄</button>
+          <button type="button" class="mood-btn" data-mood="🙂" aria-label="Bien">🙂</button>
+          <button type="button" class="mood-btn" data-mood="😐" aria-label="Neutre">😐</button>
+          <button type="button" class="mood-btn" data-mood="😔" aria-label="Difficile">😔</button>
+          <button type="button" class="mood-btn" data-mood="😤" aria-label="Frustré">😤</button>
+        </div>
+
+        <label for="journal-learned">Ce que j'ai appris aujourd'hui</label>
+        <textarea id="journal-learned" rows="3" placeholder="Ex : j'ai tenu bon même fatigué..."></textarea>
+
+        <label for="journal-improve">Ce que je veux améliorer</label>
+        <textarea id="journal-improve" rows="3" placeholder="Ex : me coucher plus tôt..."></textarea>
+
+        <button type="submit" class="btn btn-gold">Enregistrer l'entrée</button>
+      </form>
+
+      <div class="journal-entries reveal">
+        <h3>Entrées récentes</h3>
+        <ul id="journal-entries-list" class="journal-entries-list">
+          <!-- Injecté en JavaScript -->
+        </ul>
+        <p class="empty-state" id="journal-empty" hidden>Aucune entrée pour l'instant.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION STATISTIQUES ===================== -->
+<section class="stats-section" id="stats">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Les chiffres</p>
+    <h2 class="section-title reveal">Statistiques</h2>
+
+    <div class="stats-grid reveal">
+      <div class="stat-card">
+        <span class="stat-value" id="stat-challenges" data-count="0">0</span>
+        <span class="stat-label">Défis réalisés</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="stat-goals" data-count="0">0</span>
+        <span class="stat-label">Objectifs atteints</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="stat-xp" data-count="0">0</span>
+        <span class="stat-label">XP gagnés</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="stat-streak" data-count="0">0</span>
+        <span class="stat-label">Streak actuel</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="stat-best-streak" data-count="0">0</span>
+        <span class="stat-label">Meilleur streak</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="stat-success-rate" data-count="0">0%</span>
+        <span class="stat-label">Taux de réussite</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="stat-time" data-count="0">0h</span>
+        <span class="stat-label">Temps investi (est.)</span>
+      </div>
+    </div>
+
+    <div class="stats-charts reveal">
+      <div class="chart-card">
+        <h3>Répartition par difficulté</h3>
+        <div class="bar-chart" id="difficulty-chart"><!-- Injecté en JS --></div>
+      </div>
+      <div class="chart-card">
+        <h3>Activité des 7 derniers jours</h3>
+        <div class="bar-chart bar-chart--week" id="week-chart"><!-- Injecté en JS --></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION BADGES ===================== -->
+<section class="badges-section" id="badges">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Trophées</p>
+    <h2 class="section-title reveal">Badges débloqués</h2>
+
+    <div class="badges-grid reveal" id="badges-grid">
+      <!-- Injecté en JavaScript -->
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION CITATION DU JOUR ===================== -->
+<section class="quote-section" id="quote">
+  <div class="section-inner">
+    <div class="quote-card reveal">
+      <p class="quote-eyebrow">Citation du jour</p>
+      <blockquote id="quote-text">—</blockquote>
+      <p class="quote-author" id="quote-author"></p>
+      <div class="quote-actions">
+        <button class="btn btn-outline btn-small" id="quote-shuffle">Nouvelle citation</button>
+        <button class="btn btn-ghost btn-small" id="quote-manage-toggle">Gérer mes citations</button>
+      </div>
+
+      <div class="quote-manager" id="quote-manager" hidden>
+        <form id="quote-form" class="quote-form">
+          <input type="text" id="quote-input-text" placeholder="Texte de la citation" required>
+          <input type="text" id="quote-input-author" placeholder="Auteur (optionnel)">
+          <button type="submit" class="btn btn-gold btn-small">Ajouter</button>
+        </form>
+        <ul id="quote-list" class="quote-list"><!-- Injecté en JS --></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTION PARAMÈTRES ===================== -->
+<section class="settings" id="settings">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Ton espace</p>
+    <h2 class="section-title reveal">Paramètres</h2>
+
+    <form class="settings-form reveal" id="settings-form">
+      <div class="settings-row">
+        <div class="settings-avatar-wrap">
+          <img id="settings-avatar-preview" src="assets/images/default-avatar.svg" alt="Photo de profil">
+          <label for="settings-avatar-input" class="btn btn-outline btn-small">Changer la photo</label>
+          <input type="file" id="settings-avatar-input" accept="image/*" hidden>
+        </div>
+        <div class="settings-fields">
+          <label for="settings-name">Nom affiché</label>
+          <input type="text" id="settings-name" placeholder="Ton nom">
+
+          <label for="settings-color">Couleur principale</label>
+          <input type="color" id="settings-color" value="#c9a24b">
+
+          <label class="settings-toggle-label">
+            <input type="checkbox" id="settings-dark-mode" checked>
+            Mode sombre
+          </label>
+        </div>
+      </div>
+
+      <div class="settings-actions">
+        <button type="submit" class="btn btn-gold">Enregistrer les paramètres</button>
+        <button type="button" class="btn btn-danger" id="reset-data-btn">Réinitialiser toutes les données</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== SECTION CONTACT ===================== -->
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Une question ?</p>
+    <h2 class="section-title reveal">Contact</h2>
+
+    <form class="contact-form reveal" id="contact-form">
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="contact-name">Nom</label>
+          <input type="text" id="contact-name" name="name" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" name="email" required>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="contact-subject">Sujet</label>
+        <input type="text" id="contact-subject" name="subject" required>
+      </div>
+      <div class="form-field">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-gold">Envoyer le message</button>
+      <p class="form-success" id="contact-success" role="status" hidden>Message envoyé. Merci — réponse sous 48h.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">ICONIC <span>ASHAD</span></p>
+      <p>La discipline comme identité, pas comme contrainte.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="#about">À propos</a>
+        <a href="#challenges">Défis</a>
+        <a href="#goals">Objectifs</a>
+        <a href="#stats">Statistiques</a>
+      </div>
+      <div class="footer-col">
+        <h4>Ton espace</h4>
+        <a href="#journal">Journal</a>
+        <a href="#badges">Badges</a>
+        <a href="#settings">Paramètres</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p>&copy; <span id="footer-year"></span> Iconic Ashad. Créé par Ashad.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Notification toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ===================== MODALES (formulaires défis/objectifs/récompenses) ===================== -->
+<div class="modal-overlay" id="modal-overlay" hidden>
+  <div class="modal" id="modal-content" role="dialog" aria-modal="true">
+    <!-- Injecté dynamiquement en JavaScript -->
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
